@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software and the Sanidha and HTDemucs papers described in NOTICE.md."
+title: "Khamas Carnatic Separation — HTDemucs Teacher"
+type: software
+authors:
+  - name: "Khamas contributors"
+license: MIT
+keywords:
+  - Carnatic music
+  - music source separation
+  - HTDemucs
+repository-code: "https://github.com/manoj30075/khamas-carnatic-teacher"
